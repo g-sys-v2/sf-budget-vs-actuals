@@ -1,0 +1,27 @@
+--CREATE TABLE IF NOT EXISTS snowflake_std.staging.spending_and_revenue (
+CREATE OR REPLACE TABLE snowflake_std.staging.spending_and_revenue (
+    fiscal_year VARCHAR(16777216) NOT NULL,
+    related_govt_units BOOLEAN,
+    organization_group VARCHAR(16777216),
+    organization_group_code VARCHAR(16777216),
+    department VARCHAR(16777216),
+    department_code VARCHAR(16777216),
+    program VARCHAR(16777216),
+    program_code VARCHAR(16777216),
+    character VARCHAR(16777216),
+    character_code VARCHAR(16777216),
+    object VARCHAR(16777216),
+    object_code VARCHAR(16777216),
+    sub_object VARCHAR(16777216),
+    sub_object_code VARCHAR(16777216),
+    fund VARCHAR(16777216),
+    fund_code VARCHAR(16777216),
+    fund_type VARCHAR(16777216),
+    fund_type_code VARCHAR(16777216),
+    fund_category VARCHAR(16777216),
+    fund_category_code VARCHAR(16777216),
+    revenue_or_spending VARCHAR(16777216),
+    amount NUMBER(13, 2) NOT NULL,
+    data_as_of DATETIME NOT NULL,
+    data_loaded_at DATETIME NOT NULL
+);
